@@ -1,0 +1,16 @@
+{
+  "name": "전산응용기계제도기능사 CBT 60제 · 쉬운 풀이 & 음성 듣기",
+  "short_name": "기계제도CBT",
+  "description": "2002~2016년 55회차 3,300문제 · 초등학생도 이해하는 쉬운 풀이 & 다정한 AI 여성 음성",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
