@@ -1,0 +1,24 @@
+{
+  "name": "mech-cad-cbt-60-easy",
+  "version": "1.0.0",
+  "description": "- **라이브 웹앱 (Vercel)**: https://mech-cad-cbt-60-easy.vercel.app/ - **수록 범위**: 2002~2016년 **55회차 · 3,300문제** (전 3과목: 기계재료 및 요소 · 기계가공법 및 안전관리 · 기계제도 CAD)",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jincheolsin364-source/mech-cad-cbt-60-easy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jincheolsin364-source/mech-cad-cbt-60-easy/issues"
+  },
+  "homepage": "https://github.com/jincheolsin364-source/mech-cad-cbt-60-easy#readme",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}
