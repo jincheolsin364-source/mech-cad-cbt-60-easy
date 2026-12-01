@@ -1,18 +1,18 @@
 /* ============================================================================
  * Service Worker for 전산응용기계제도기능사 CBT 60제 (Android WebAPK / Offline PWA)
  * ============================================================================ */
-const CACHE_VERSION = 'mech-cbt-pwa-v2';
+const CACHE_VERSION = 'mech-cbt-pwa-v3';
 const SHELL_URLS = [
   './',
   './index.html',
   './manifest.json',
-  './styles.css?v=8',
-  './data/index.js?v=8',
-  './data/concept_bank.js?v=8',
-  './supertonic_web.js?v=8',
-  './tts.js?v=8',
-  './easy_explainer.js?v=8',
-  './app.js?v=8',
+  './styles.css?v=9',
+  './data/index.js?v=9',
+  './data/concept_bank.js?v=9',
+  './supertonic_web.js?v=9',
+  './tts.js?v=9',
+  './easy_explainer.js?v=9',
+  './app.js?v=9',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon.svg'

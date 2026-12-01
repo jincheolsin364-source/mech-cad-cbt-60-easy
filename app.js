@@ -142,7 +142,9 @@
   let wrongMeta = loadMeta(STORAGE_KEYS.wrongMeta, wrongIds);
   let bmMeta = loadMeta(STORAGE_KEYS.bmMeta, bookmarkIds);
   let activeSessionUpdatedAt = Number(localStorage.getItem(STORAGE_KEYS.sessionUpdatedAt) || '0') || 0;
-  let syncKey = (localStorage.getItem(STORAGE_KEYS.syncKey) || '').trim();
+  const DEFAULT_SYNC_KEY = '6820';
+  const _rawSyncKey = localStorage.getItem(STORAGE_KEYS.syncKey);
+  let syncKey = _rawSyncKey === null ? DEFAULT_SYNC_KEY : _rawSyncKey.trim();
   let lastSyncAt = Number(localStorage.getItem(STORAGE_KEYS.syncAt) || '0') || 0;
   let syncDebounce = null;
   let syncInFlight = false;
@@ -1504,7 +1506,7 @@
     syncKey = '';
     lastSyncAt = 0;
     try {
-      localStorage.removeItem(STORAGE_KEYS.syncKey);
+      localStorage.setItem(STORAGE_KEYS.syncKey, '');
       localStorage.removeItem(STORAGE_KEYS.syncAt);
     } catch {}
     $('syncKeyInput').value = '';
